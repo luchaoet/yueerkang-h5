@@ -1,0 +1,24 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='750' height='470' viewBox='0 0 750 470'>
+  <defs>
+    <linearGradient id='sky' x1='0' y1='0' x2='0' y2='1'>
+      <stop offset='0%' stop-color='#0a0a1a'/><stop offset='60%' stop-color='#1a1035'/><stop offset='100%' stop-color='#2d1b4e'/>
+    </linearGradient>
+    <linearGradient id='water' x1='0' y1='0' x2='0' y2='1'>
+      <stop offset='0%' stop-color='#1a0a20'/><stop offset='100%' stop-color='#0d0515'/>
+    </linearGradient>
+  </defs>
+  <rect width='750' height='300' fill='url(#sky)'/>
+  <rect y='300' width='750' height='170' fill='url(#water)'/>
+  <rect x='50' y='120' width='40' height='180' fill='#c41e3a' opacity='0.9'/>
+  <rect x='100' y='80' width='55' height='220' fill='#e8334a' opacity='0.85'/>
+  <rect x='170' y='100' width='45' height='200' fill='#ff4466' opacity='0.8'/>
+  <rect x='230' y='60' width='60' height='240' fill='#c41e3a' opacity='0.9'/>
+  <rect x='310' y='90' width='50' height='210' fill='#e8334a' opacity='0.85'/>
+  <rect x='380' y='70' width='70' height='230' fill='#ff2255' opacity='0.9'/>
+  <rect x='470' y='110' width='45' height='190' fill='#c41e3a' opacity='0.8'/>
+  <rect x='530' y='85' width='55' height='215' fill='#e8334a' opacity='0.85'/>
+  <rect x='600' y='100' width='50' height='200' fill='#ff4466' opacity='0.8'/>
+  <rect x='660' y='130' width='40' height='170' fill='#c41e3a' opacity='0.75'/>
+  <ellipse cx='375' cy='310' rx='400' ry='20' fill='rgba(255,50,80,0.15)'/>
+  <rect x='0' y='295' width='750' height='5' fill='rgba(255,100,120,0.3)'/>
+</svg>
